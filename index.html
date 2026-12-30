@@ -1,15 +1,28 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-IE">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <meta name="theme-color" content="#0f172a">
-<link rel="icon" href="data:,">
+<link rel="canonical" href="https://davej91.github.io/antigravity-auditor-playbook/">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230f172a'/%3E%3Cpath d='M9 16.5l4.8 4.8L23 11.5' fill='none' stroke='%2334d5d0' stroke-width='3.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@500;600;700&family=Roboto:ital,wght@0,400;0,500;0,700;1,400&family=Roboto+Mono:wght@500;600&display=swap" rel="stylesheet">
 <title>Levelling Up for the Agentic Age — An Independent Internal Auditor, Governance Advisor &amp; Board Member’s Guide</title>
 <meta name="description" content="A peer-to-peer guide for Irish independent internal auditors, governance advisors, and Board/Audit Committee members moving from Claude to Google Antigravity: 30-minute migration, isolated multi-hat folders, 10-minute Board Pack prep, diplomatic executive emails, parallel batch testing, and offline ARC dashboards.">
+<meta property="og:title" content="Levelling Up for the Agentic Age — An Independent Internal Auditor, Governance Advisor &amp; Board Member’s Guide">
+<meta property="og:description" content="Moving cleanly from Claude to Google Antigravity in Ireland: 30-minute migration, isolated multi-hat folders, 10-minute Board Pack prep, diplomatic emails, parallel batch testing, and offline ARC dashboards.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://davej91.github.io/antigravity-auditor-playbook/">
+<meta property="og:image" content="https://davej91.github.io/antigravity-auditor-playbook/images/hero-auditor-desk.jpg">
+<meta property="og:image:alt" content="Sunlit executive home-audit desk illustration with Midnight Navy laptop, risk matrix heatmap, assurance shield, and audit trail timeline">
+<meta property="og:locale" content="en_IE">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Levelling Up for the Agentic Age — Internal Auditor, Governance &amp; Board Guide">
+<meta name="twitter:description" content="Peer-to-peer Irish sole-practitioner playbook for moving from Claude to Google Antigravity with IIA GIAS rigour and offline Board dashboards.">
+<meta name="twitter:image" content="https://davej91.github.io/antigravity-auditor-playbook/images/hero-auditor-desk.jpg">
+<noscript><style>.page-loader{display:none!important}.reveal{opacity:1!important;transform:none!important}</style></noscript>
 <link rel="preload" as="image" href="./images/hero-auditor-desk.jpg">
 <link rel="preload" as="image" href="./images/auditor-tools-ecosystem.jpg">
 <link rel="preload" as="image" href="./images/logos/antigravity.png">
@@ -106,6 +119,58 @@
   }
 
   a:hover { text-decoration: underline; }
+
+  /* Skip Link & High-Contrast Focus Indicators (WCAG 2.4.1 & 2.4.7) */
+  .skip-link {
+    position: absolute;
+    left: -9999px;
+    top: 8px;
+    z-index: 10000;
+    background: var(--navy);
+    color: #ffffff;
+    border: 2px solid var(--aqua);
+    border-radius: 6px;
+    padding: 10px 16px;
+    font-family: var(--font-display);
+    font-size: 13.5px;
+    font-weight: 600;
+    text-decoration: none;
+  }
+  .skip-link:focus {
+    left: 12px;
+    outline: 3px solid var(--aqua);
+    outline-offset: 2px;
+  }
+  #main-content:focus { outline: none; }
+
+  a:focus-visible,
+  button:focus-visible,
+  summary:focus-visible,
+  [role="checkbox"]:focus-visible,
+  .picker-chip:focus-visible,
+  .nav-pill:focus-visible,
+  .seg-btn:focus-visible,
+  .copy-btn:focus-visible,
+  .m3-fab:focus-visible {
+    outline: 3px solid #155e75;
+    outline-offset: 2px;
+  }
+
+  .hero :focus-visible,
+  .nav-wrap :focus-visible,
+  .shortcuts-box :focus-visible,
+  .site-footer :focus-visible,
+  .slab.navy :focus-visible,
+  .tool-tile.navy :focus-visible,
+  .m3-fab:focus-visible {
+    outline-color: #34d5d0;
+  }
+
+  body.anims-paused *,
+  body.anims-paused *::before,
+  body.anims-paused *::after {
+    animation-play-state: paused !important;
+  }
 
   /* Preloader */
   .page-loader {
@@ -302,10 +367,15 @@
     text-decoration: none;
     cursor: pointer;
     border: none;
-    min-height: 42px;
+    min-height: 44px;
     position: relative;
     overflow: hidden;
     transition: background 0.15s ease, transform 0.1s ease;
+  }
+  .btn.btn-compact {
+    min-height: 36px;
+    padding: 6px 12px;
+    font-size: 12.5px;
   }
   .btn:hover { text-decoration: none; }
   .btn:active { transform: scale(0.98); }
@@ -1291,19 +1361,46 @@
     .grid-4 { grid-template-columns: repeat(4, 1fr); }
   }
 
+  @media (max-width: 768px) {
+    .nav-pill {
+      display: inline-flex;
+      align-items: center;
+      min-height: 44px;
+      padding: 10px 12px;
+    }
+    .copy-btn,
+    .seg-btn,
+    .picker-chip,
+    .btn.btn-compact {
+      min-height: 44px;
+      padding: 10px 14px;
+    }
+    footer.site-footer a {
+      display: inline-flex;
+      align-items: center;
+      min-height: 44px;
+      padding: 4px 6px;
+    }
+  }
+
   @media (prefers-reduced-motion: reduce) {
     *, *::before, *::after { animation: none !important; transition: none !important; }
     .reveal { opacity: 1 !important; transform: none !important; }
+    .art-overlay { display: none !important; }
   }
 
   @media print {
-    .top-accent-bar, .page-loader, .nav-wrap, .m3-fab, .m3-snackbar, .copy-btn, .art-overlay { display: none !important; }
+    .top-accent-bar, .read-progress, .skip-link, .page-loader, .nav-wrap, .m3-fab, .m3-snackbar, .copy-btn, .art-overlay, #pauseAnimBtn { display: none !important; }
     body { background: #ffffff; }
+    .reveal { opacity: 1 !important; transform: none !important; }
+    details.accordion { display: block; }
+    details.accordion > .accordion-body { display: block !important; }
     .hero { background: #0f172a !important; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
   }
 </style>
 </head>
 <body>
+<a class="skip-link" href="#main-content">Skip to main content</a>
 <div class="top-accent-bar" aria-hidden="true"></div>
 <div class="page-loader" id="pageLoader" aria-hidden="true">
   <div class="loader-mark">
@@ -1385,7 +1482,7 @@
 
     <div class="hero-actions">
       <a class="btn btn-primary" href="#migrate">Start Your 30-Minute Claude Migration</a>
-      <a class="btn btn-secondary" href="./Antigravity_Internal_Auditor_Playbook.pdf" target="_blank" rel="noopener">Download 15-Page Printable PDF</a>
+      <a class="btn btn-secondary" href="./Antigravity_Internal_Auditor_Playbook.pdf" target="_blank" rel="noopener noreferrer">Download 15-Page Printable PDF</a>
     </div>
   </div>
 </header>
@@ -1395,7 +1492,7 @@
   <div class="nav-rail" id="navRail">
     <div class="nav-scroll" id="navScroll">
       <div class="nav-indicator" id="navIndicator" aria-hidden="true"></div>
-      <a class="nav-pill active" href="#start">Start</a>
+      <a class="nav-pill active" href="#start" aria-current="location">Start</a>
       <a class="nav-pill" href="#migrate">Migrate</a>
       <a class="nav-pill" href="#privacy">Privacy</a>
       <a class="nav-pill" href="#playbooks">Playbooks</a>
@@ -1408,7 +1505,7 @@
   <div class="read-progress"><div class="read-progress-fill" id="readProgress"></div></div>
 </nav>
 
-<main>
+<main id="main-content" tabindex="-1">
 
 <!-- ==================== PART 1: WHY UPGRADE FROM CLAUDE ==================== -->
 <section id="start">
@@ -1508,7 +1605,8 @@
   <!-- Diagram 1: Claude vs Antigravity Architecture -->
   <div class="diagram-slab">
     <div class="diagram-label">Visual Architecture: Single-Thread Claude Project vs. Isolated Local Antigravity Fieldwork</div>
-    <svg viewBox="0 0 640 202">
+    <svg viewBox="0 0 640 202" role="img" aria-label="Architecture diagram comparing a manual single-thread Claude Project loop with an isolated local Google Antigravity client project running parallel batch workflows, swarms, and an independent verifier gate">
+      <title>Claude Project vs. Google Antigravity Isolated Client Fieldwork</title>
       <defs>
         <marker id="arr-slate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#64748b"/></marker>
         <marker id="arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#155e75"/></marker>
@@ -1543,7 +1641,7 @@
       <rect x="228" y="108" width="174" height="74" rx="6" fill="#155e75"/>
       <text x="315" y="132" text-anchor="middle" font-family="DM Sans,sans-serif" font-size="12.5" font-weight="600" fill="#ffffff">Antigravity Engine</text>
       <text x="315" y="149" text-anchor="middle" font-family="Roboto,sans-serif" font-size="9.8" fill="#e2f4f3">/run-workflow &bull; /swarm</text>
-      <text x="315" y="166" text-anchor="middle" font-family="Roboto,sans-serif" font-size="9.4" fill="#ff7eb6">Independent @verifier gate</text>
+      <text x="315" y="166" text-anchor="middle" font-family="Roboto,sans-serif" font-size="9.4" fill="#ffffff">Independent @verifier gate</text>
 
       <line x1="406" y1="136" x2="452" y2="117" stroke="#34d5d0" stroke-width="1.8" class="svg-flow" marker-end="url(#arr-green)"/>
       <line x1="406" y1="145" x2="452" y2="145" stroke="#34d5d0" stroke-width="1.8" class="svg-flow" marker-end="url(#arr-green)"/>
@@ -1860,7 +1958,8 @@ Strict rules before writing anything:
   <!-- Diagram 2: 4-Step Audit Evidence-to-Board Flow -->
   <div class="diagram-slab">
     <div class="diagram-label">End-to-End Sole-Practitioner Flow: Local PBC Evidence to Verified ARC Pack</div>
-    <svg viewBox="0 0 640 80">
+    <svg viewBox="0 0 640 80" role="img" aria-label="Four-step engagement flow from isolated local PBC folder through parallel batch testing and auditor verification to an offline Board Pack and scheduled follow-ups">
+      <title>Four-Step Audit Evidence-to-Board Flow</title>
       <defs>
         <marker id="arr-ev-t" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#155e75"/></marker>
         <marker id="arr-ev-g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#0f6b5b"/></marker>
@@ -2075,20 +2174,22 @@ Produce three working papers:
   <p class="section-intro">Unlike a cloud-hosted Claude Artifact, Antigravity builds a <strong>100% self-contained single-file <code>.html</code> dashboard</strong> saved right inside your client’s <code>06_Final_ARC_Pack/</code> folder. Open it locally in Chrome or Edge during an Audit &amp; Risk Committee meeting—even with Wi-Fi switched off—filter findings live, and click <strong>Print Board Pack PDF</strong>. Zero client data ever leaves your device.</p>
 
   <!-- Live Interactive Audit_Risk_Dashboard.html Preview -->
-  <div class="slab">
+  <div class="slab" id="auditDashSlab">
     <div class="dash-controls">
-      <div class="seg-group" role="tablist" aria-label="Audit Dashboard Scenario Filter">
-        <button class="seg-btn active" type="button" data-dash="all">All Findings (14)</button>
-        <button class="seg-btn" type="button" data-dash="high">High Risk Only (3)</button>
-        <button class="seg-btn" type="button" data-dash="overdue">Overdue Actions (4)</button>
+      <div class="seg-group" role="group" aria-label="Audit Dashboard Scenario Filter">
+        <button class="seg-btn active" type="button" data-dash="all" aria-pressed="true">All Findings (14)</button>
+        <button class="seg-btn" type="button" data-dash="high" aria-pressed="false">High Risk Only (3)</button>
+        <button class="seg-btn" type="button" data-dash="overdue" aria-pressed="false">Overdue Actions (4)</button>
       </div>
       <div style="display:flex; align-items:center; gap:8px; flex-wrap:wrap;">
-        <span class="demo-live-badge"><span class="demo-live-dot"></span><span id="dashScenarioLabel">All Findings (14)</span></span>
-        <button class="btn btn-navy" type="button" id="dashPrintBtn" style="min-height:32px; padding:5px 12px; font-size:12px;">Print Board Pack PDF</button>
+        <span class="demo-live-badge"><span class="demo-live-dot" aria-hidden="true"></span><span id="dashScenarioLabel" aria-live="polite">All Findings (14)</span></span>
+        <button class="seg-btn" type="button" id="pauseAnimBtn" aria-pressed="false">Pause animations</button>
+        <button class="btn btn-navy btn-compact" type="button" id="dashPrintBtn">Print Board Pack PDF</button>
       </div>
     </div>
 
-    <svg viewBox="0 0 640 206" aria-label="Interactive Audit Risk Dashboard Preview">
+    <svg viewBox="0 0 640 206" role="img" aria-label="Interactive offline Audit Risk Dashboard preview showing High, Medium, and Low risk finding counts, Management Action closure percentage, and executive Audit Committee takeaway">
+      <title>Offline Audit_Risk_Dashboard.html Preview</title>
       <rect x="2" y="2" width="636" height="202" rx="6" fill="#ffffff"/>
       <!-- Top Bar inside simulated offline app -->
       <rect x="2" y="2" width="636" height="30" rx="6" fill="#0f172a"/>
@@ -2097,8 +2198,8 @@ Produce three working papers:
       <circle cx="30" cy="17" r="3.8" fill="#34d5d0"/>
       <circle cx="42" cy="17" r="3.8" fill="#94a3b8"/>
       <text x="58" y="20.5" font-family="Roboto Mono,monospace" font-size="8.6" fill="#e2e8f0">Audit_Risk_Dashboard.html &bull; 01/01/2026–30/06/2026 &bull; 100% Offline Local HTML</text>
-      <rect x="514" y="9" width="114" height="16" rx="4" fill="#155e75"/>
-      <text x="571" y="20" text-anchor="middle" font-family="DM Sans,sans-serif" font-size="8.4" font-weight="600" fill="#34d5d0">Reasonable Assurance</text>
+      <rect x="514" y="9" width="114" height="16" rx="4" fill="#0e4a5d"/>
+      <text x="571" y="20" text-anchor="middle" font-family="DM Sans,sans-serif" font-size="8.4" font-weight="600" fill="#ffffff">Reasonable Assurance</text>
 
       <!-- Left Panel: Risk Breakdown Bars -->
       <rect x="14" y="42" width="298" height="114" rx="6" fill="#f8fafc"/>
@@ -2131,11 +2232,11 @@ Produce three working papers:
       <rect x="338" y="102" width="274" height="9" rx="4.5" fill="#1e293b"/>
       <rect id="dashClosedBar" x="338" y="102" width="175" height="9" rx="4.5" fill="#34d5d0" style="transition: width 0.45s cubic-bezier(0.2,0,0,1);"/>
       <rect x="338" y="121" width="274" height="26" rx="4" fill="#1e293b"/>
-      <text id="dashCallout" x="348" y="137" font-family="Roboto,sans-serif" font-size="8.6" fill="#ff7eb6">ARC Focus: 3 High-risk items on SoD, waivers &amp; DR failover.</text>
+      <text id="dashCallout" aria-live="polite" x="348" y="137" font-family="Roboto,sans-serif" font-size="8.6" fill="#ff7eb6">ARC Focus: 3 High-risk items on SoD, waivers &amp; DR failover.</text>
 
       <!-- Bottom Executive Takeaway Strip -->
       <rect x="14" y="164" width="612" height="32" rx="6" fill="#eef3f8"/>
-      <text id="dashTakeaway" x="26" y="183.5" font-family="Roboto,sans-serif" font-size="9" fill="#0f172a">Core financial controls operate reliably; 3 High-risk exceptions require ARC oversight on supplier masterfile SoD, waivers &amp; DR testing.</text>
+      <text id="dashTakeaway" aria-live="polite" x="26" y="183.5" font-family="Roboto,sans-serif" font-size="9" fill="#0f172a">Core financial controls operate reliably; 3 High-risk exceptions require ARC oversight on supplier masterfile SoD, waivers &amp; DR testing.</text>
     </svg>
 
     <div class="dash-rows">
@@ -2217,15 +2318,15 @@ Produce three working papers:
   <div class="slab aqua">
     <h3>10-Second Auditor Mode Picker</h3>
     <p style="font-size: 14px; color: var(--muted); margin-bottom: 4px;">Select the task on your desk right now:</p>
-    <div class="picker-chips" id="modeChips">
-      <button class="picker-chip active" type="button" data-mode="batch">Test 50 PDF invoices/files</button>
-      <button class="picker-chip" type="button" data-mode="board">Prep a 200-page Board Pack</button>
-      <button class="picker-chip" type="button" data-mode="gap">Policy vs. practice gap review</button>
-      <button class="picker-chip" type="button" data-mode="report">Polish ARC report / Board email</button>
-      <button class="picker-chip" type="button" data-mode="chasers">Monday overdue action chasers</button>
-      <button class="picker-chip" type="button" data-mode="standards">Absorb GIAS / State Bodies Code</button>
+    <div class="picker-chips" id="modeChips" role="group" aria-label="Select your audit task">
+      <button class="picker-chip active" type="button" data-mode="batch" aria-pressed="true">Test 50 PDF invoices/files</button>
+      <button class="picker-chip" type="button" data-mode="board" aria-pressed="false">Prep a 200-page Board Pack</button>
+      <button class="picker-chip" type="button" data-mode="gap" aria-pressed="false">Policy vs. practice gap review</button>
+      <button class="picker-chip" type="button" data-mode="report" aria-pressed="false">Polish ARC report / Board email</button>
+      <button class="picker-chip" type="button" data-mode="chasers" aria-pressed="false">Monday overdue action chasers</button>
+      <button class="picker-chip" type="button" data-mode="standards" aria-pressed="false">Absorb GIAS / State Bodies Code</button>
     </div>
-    <div class="picker-result" id="modeResult">
+    <div class="picker-result" id="modeResult" aria-live="polite">
       <div class="picker-mode" id="modeTitle">/run-workflow &mdash; Parallel Batch Testing</div>
       <p id="modeDesc" style="margin: 0 0 6px; font-size: 14px;">Fans out one isolated control check per PDF across 30–100+ working papers simultaneously, writing a complete Pass/Fail CSV with exact <code>[Filename, Page #]</code> citations—zero single-thread fatigue.</p>
       <div id="modeCmd" style="font-size: 13px; color: var(--teal); font-family: var(--font-mono);">Starter: /run-workflow Test every PDF in 02_PBC_Evidence/ against our 6-attribute matrix</div>
@@ -2235,7 +2336,8 @@ Produce three working papers:
   <!-- Diagram 3: Animated "/" Speed-Dial Menu -->
   <div class="diagram-slab">
     <div class="diagram-label">Speed-Dial Menu: What Happens When You Type “/” in Antigravity</div>
-    <svg viewBox="0 0 640 170">
+    <svg viewBox="0 0 640 170" role="img" aria-label="Speed-dial slash command menu listing /run-workflow, /swarm, /schedule, /learn, and /compact">
+      <title>Antigravity Slash Command Speed-Dial Menu</title>
       <rect x="4" y="4" width="632" height="162" rx="6" fill="#ffffff"/>
       <rect x="18" y="14" width="448" height="106" rx="6" fill="#f8fafc" stroke="#cbd5e1"/>
       <rect id="slashHighlight" x="23" y="19" width="438" height="20" rx="4" fill="#0f172a" style="transition: transform 0.32s cubic-bezier(0.2,0,0,1);"/>
@@ -2277,7 +2379,8 @@ Produce three working papers:
   <!-- Diagram 4: /swarm Policy-vs-Practice with @verifier -->
   <div class="diagram-slab">
     <div class="diagram-label">How a /swarm Separates Policy Review, Evidence Testing &amp; Independent Verification</div>
-    <svg viewBox="0 0 640 218">
+    <svg viewBox="0 0 640 218" role="img" aria-label="Multi-agent swarm diagram showing Coordinator splitting a governance audit across @policy-mapper, @evidence-checker, and @risk-rater into an independent @verifier quality-assurance gate">
+      <title>Swarm Policy-vs-Practice Architecture with Independent @verifier</title>
       <defs>
         <marker id="sw-t" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#155e75"/></marker>
         <marker id="sw-g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#0f6b5b"/></marker>
@@ -2328,7 +2431,8 @@ Produce three working papers:
   <!-- Diagram 5: Weekly Follow-Up Autopilot Timeline -->
   <div class="diagram-slab">
     <div class="diagram-label">Weekly Sole-Practitioner Rhythm (/automation &amp; /schedule — Strictly Draft-Only)</div>
-    <svg viewBox="0 0 640 94">
+    <svg viewBox="0 0 640 94" role="img" aria-label="Four-node weekly schedule showing Monday 08:30 Overdue Scan, Wednesday 09:00 PBC Check, Thursday 14:00 ARC Readiness, and Friday 15:30 Weekly Wrap">
+      <title>Weekly Sole-Practitioner Automation Rhythm</title>
       <line x1="56" y1="24" x2="584" y2="24" stroke="#cbd5e1" stroke-width="3" stroke-linecap="round"/>
       <g class="svg-pulse"><circle cx="84" cy="24" r="10" fill="#0f172a"/><text x="84" y="28" text-anchor="middle" font-family="DM Sans,sans-serif" font-size="9.5" font-weight="600" fill="#34d5d0">1</text></g>
       <text x="84" y="48" text-anchor="middle" font-family="DM Sans,sans-serif" font-size="8.8" font-weight="600" fill="#155e75">Mon 08:30</text>
@@ -2355,7 +2459,8 @@ Produce three working papers:
   <!-- Diagram 6: 4 Power Modes Map -->
   <div class="diagram-slab">
     <div class="diagram-label">Four Antigravity Power Modes at a Glance</div>
-    <svg viewBox="0 0 640 144">
+    <svg viewBox="0 0 640 144" role="img" aria-label="Four power modes comparison: /schedule for recurring overdue drafts, /run-workflow for parallel batch fieldwork, Ctrl + L for surgical inline report edits, and /swarm for team review with @verifier">
+      <title>Four Antigravity Power Modes</title>
       <rect x="4" y="6" width="150" height="132" rx="6" fill="#ffffff"/>
       <text x="79" y="28" text-anchor="middle" font-family="Roboto Mono,monospace" font-size="10.5" font-weight="600" fill="#155e75">/schedule</text>
       <circle cx="79" cy="64" r="18" fill="#e2f4f3"/>
@@ -2555,7 +2660,7 @@ Produce three working papers:
 
 <footer class="site-footer">
   <div><strong>Levelling Up for the Agentic Age</strong> &mdash; An Independent Internal Auditor, Governance Advisor &amp; Board Member’s Guide (Ireland &bull; IIA GIAS)</div>
-  <div style="margin-top: 6px; color: #94a3b8;">Firm-neutral sole-practitioner playbook &bull; Moving cleanly from Claude to Google Antigravity &bull; <a href="./Antigravity_Internal_Auditor_Playbook.pdf" target="_blank" rel="noopener" style="color: #34d5d0;">Download 15-Page Printable A4 PDF</a></div>
+  <div style="margin-top: 6px; color: #94a3b8;">Firm-neutral sole-practitioner playbook &bull; Moving cleanly from Claude to Google Antigravity &bull; <a href="./Antigravity_Internal_Auditor_Playbook.pdf" target="_blank" rel="noopener noreferrer" style="color: #34d5d0;">Download 15-Page Printable A4 PDF</a></div>
 </footer>
 
 <button class="m3-fab" id="backToTop" aria-label="Back to top" title="Back to top">
@@ -2564,15 +2669,37 @@ Produce three working papers:
 <div class="m3-snackbar" id="m3Snackbar" role="status" aria-live="polite">Prompt copied to clipboard</div>
 
 <script>
-  // 1. Preloader dismiss
-  window.addEventListener('load', () => {
+  // 1. Preloader dismiss (completely removed from layout & accessibility tree once faded)
+  function dismissLoader() {
     const loader = document.getElementById('pageLoader');
-    if (loader) setTimeout(() => loader.classList.add('done'), 220);
-  });
-  setTimeout(() => {
-    const loader = document.getElementById('pageLoader');
-    if (loader) loader.classList.add('done');
-  }, 1600);
+    if (!loader || loader.dataset.dismissed) return;
+    loader.dataset.dismissed = '1';
+    loader.classList.add('done');
+    loader.setAttribute('inert', '');
+    setTimeout(() => { loader.style.display = 'none'; }, 420);
+  }
+  window.addEventListener('load', () => setTimeout(dismissLoader, 200));
+  setTimeout(dismissLoader, 1500);
+
+  // Global animation pause state & SMIL reduced-motion enforcement (WCAG 2.2.2 & 2.3.3)
+  const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  let globalAnimsPaused = prefersReducedMotion;
+  let dashTimer = null;
+  let slashTimer = null;
+  let dashUserStopped = false;
+
+  function setSvgSmilPaused(paused) {
+    document.querySelectorAll('svg').forEach(svg => {
+      try {
+        if (paused && typeof svg.pauseAnimations === 'function') svg.pauseAnimations();
+        else if (!paused && typeof svg.unpauseAnimations === 'function') svg.unpauseAnimations();
+      } catch {}
+    });
+  }
+  if (prefersReducedMotion) {
+    document.body.classList.add('anims-paused');
+    setSvgSmilPaused(true);
+  }
 
   // 2. Material 3 Ripples on buttons & chips
   document.addEventListener('click', (e) => {
@@ -2665,8 +2792,12 @@ Produce three working papers:
     const cEl = document.getElementById('modeCmd');
     chips.forEach(chip => {
       chip.addEventListener('click', () => {
-        chips.forEach(c => c.classList.remove('active'));
+        chips.forEach(c => {
+          c.classList.remove('active');
+          c.setAttribute('aria-pressed', 'false');
+        });
         chip.classList.add('active');
+        chip.setAttribute('aria-pressed', 'true');
         const info = data[chip.dataset.mode];
         if (!info || !res) return;
         res.classList.add('switching');
@@ -2737,7 +2868,11 @@ Produce three working papers:
     function renderDash(key) {
       const s = scenarios[key];
       if (!s) return;
-      btns.forEach(b => b.classList.toggle('active', b.dataset.dash === key));
+      btns.forEach(b => {
+        const isAct = b.dataset.dash === key;
+        b.classList.toggle('active', isAct);
+        b.setAttribute('aria-pressed', String(isAct));
+      });
       const setT = (id, v) => { const el = document.getElementById(id); if (el) el.textContent = v; };
       const setW = (id, w) => { const el = document.getElementById(id); if (el) el.setAttribute('width', w); };
       setT('dashScenarioLabel', s.label);
@@ -2756,11 +2891,15 @@ Produce three working papers:
       }
     }
 
-    let timer = null;
-    function startCycle() {
-      if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-      clearInterval(timer);
-      timer = setInterval(() => {
+    function stopDashCycle() {
+      clearInterval(dashTimer);
+      dashTimer = null;
+    }
+
+    function startDashCycle() {
+      stopDashCycle();
+      if (globalAnimsPaused || dashUserStopped) return;
+      dashTimer = setInterval(() => {
         idx = (idx + 1) % keys.length;
         renderDash(keys[idx]);
       }, 4800);
@@ -2769,10 +2908,42 @@ Produce three working papers:
     btns.forEach(b => {
       b.addEventListener('click', () => {
         idx = keys.indexOf(b.dataset.dash);
+        dashUserStopped = true;
+        stopDashCycle();
         renderDash(b.dataset.dash);
-        startCycle();
       });
     });
+
+    const dashSlab = document.getElementById('auditDashSlab');
+    if (dashSlab) {
+      dashSlab.addEventListener('mouseenter', stopDashCycle);
+      dashSlab.addEventListener('focusin', stopDashCycle);
+      dashSlab.addEventListener('mouseleave', () => { if (!globalAnimsPaused && !dashUserStopped) startDashCycle(); });
+    }
+
+    const pauseBtn = document.getElementById('pauseAnimBtn');
+    if (pauseBtn) {
+      if (prefersReducedMotion) {
+        pauseBtn.setAttribute('aria-pressed', 'true');
+        pauseBtn.textContent = 'Animations paused';
+      }
+      pauseBtn.addEventListener('click', () => {
+        globalAnimsPaused = !globalAnimsPaused;
+        pauseBtn.setAttribute('aria-pressed', String(globalAnimsPaused));
+        pauseBtn.textContent = globalAnimsPaused ? 'Resume animations' : 'Pause animations';
+        document.body.classList.toggle('anims-paused', globalAnimsPaused);
+        setSvgSmilPaused(globalAnimsPaused);
+        if (globalAnimsPaused) {
+          stopDashCycle();
+          clearInterval(slashTimer);
+          slashTimer = null;
+        } else {
+          dashUserStopped = false;
+          startDashCycle();
+          if (typeof window.__startSlashDemo === 'function') window.__startSlashDemo();
+        }
+      });
+    }
 
     const printBtn = document.getElementById('dashPrintBtn');
     if (printBtn) {
@@ -2780,24 +2951,29 @@ Produce three working papers:
     }
 
     renderDash('all');
-    startCycle();
+    startDashCycle();
   })();
 
   // 6. Animated "/" Speed-Dial Menu Highlight
   (function initSlashDemo() {
     const hi = document.getElementById('slashHighlight');
     const rows = Array.from(document.querySelectorAll('.svg-cmd-row'));
-    if (!hi || !rows.length || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    if (!hi || !rows.length) return;
     let i = 0;
-    setInterval(() => {
-      i = (i + 1) % rows.length;
-      hi.style.transform = `translateY(${i * 21}px)`;
-      rows.forEach((r, ri) => {
-        const ts = r.querySelectorAll('text');
-        if (ts[0]) ts[0].setAttribute('fill', ri === i ? '#34d5d0' : '#155e75');
-        if (ts[1]) ts[1].setAttribute('fill', ri === i ? '#ffffff' : '#475569');
-      });
-    }, 2400);
+    window.__startSlashDemo = function () {
+      clearInterval(slashTimer);
+      if (globalAnimsPaused) return;
+      slashTimer = setInterval(() => {
+        i = (i + 1) % rows.length;
+        hi.style.transform = `translateY(${i * 21}px)`;
+        rows.forEach((r, ri) => {
+          const ts = r.querySelectorAll('text');
+          if (ts[0]) ts[0].setAttribute('fill', ri === i ? '#34d5d0' : '#155e75');
+          if (ts[1]) ts[1].setAttribute('fill', ri === i ? '#ffffff' : '#475569');
+        });
+      }, 2400);
+    };
+    window.__startSlashDemo();
   })();
 
   // 7. Interactive 7-Day Checklist (agy_auditor_try_v1) + Navy/Aqua/Rose Confetti
@@ -2912,12 +3088,15 @@ Produce three working papers:
       const act = p.getAttribute('href') === '#' + id;
       p.classList.toggle('active', act);
       if (act) {
+        p.setAttribute('aria-current', 'location');
         moveIndicator(p);
         const maxS = navScroll.scrollWidth - navScroll.clientWidth;
         if (maxS > 4) {
           const left = p.offsetLeft - (navScroll.clientWidth - p.offsetWidth) / 2;
           navScroll.scrollTo({ left: Math.max(0, Math.min(maxS, left)), behavior: 'smooth' });
         }
+      } else {
+        p.removeAttribute('aria-current');
       }
     });
   }
